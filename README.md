@@ -1,4 +1,4 @@
-# 🏛️ UIN Inventory - Campus Asset Management System
+#UIN Inventory - Campus Asset Management System
 
 **UIN Inventory** adalah aplikasi manajemen aset berbasis *mobile* dan *web* yang dirancang khusus untuk **UIN Imam Bonjol Padang**. Aplikasi ini mendigitalisasi proses peminjaman dan pengembalian barang inventaris (seperti Proyektor, Kabel HDMI, dll) di bagian Tata Usaha (TU).
 
